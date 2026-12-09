@@ -2,7 +2,7 @@
 
 Welcome to the support page for Yo! Mamma, the study app where a cartoon study buddy sits with you while you focus, cheers you on, and lets you know when you've picked up your phone.
 
-Yo! Mamma is free, works on iPhone and iPad (iOS 27.2 or later), and has no accounts, no ads and no analytics.
+Yo! Mamma is free, works on iPhone and iPad (iOS 27 or later), and has no accounts, no ads and no analytics.
 
 ## What You Can Do
 

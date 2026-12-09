@@ -1,6 +1,6 @@
 # Privacy Policy for Yo! Mamma
 
-**Last Updated:** November 23, 2026
+**Last Updated:** December 10, 2026
 
 **Introduction**
 
@@ -31,11 +31,13 @@ We do not collect location data, contacts or photos.
 
 **Camera and Face Data**
 
-On iPhones with Face ID, the Application uses the front (TrueDepth) camera during focus sessions, and in the Crew Lab screen in Settings, to see where your eyes are looking. This lets your study buddy's eyes follow yours and lets the Application warn you when you look at your phone.
+On iPhones with Face ID, the Application uses the front (TrueDepth) camera, with Apple's ARKit face tracking, during focus sessions to see where your eyes are looking. This lets your study buddy's eyes follow yours, lets the Application warn you when you look at your phone, and lets it show how much of the session your eyes were on your work.
 
 *   The face and eye information is processed on your device, in memory, only while it is being used.
 *   No photos or video are taken, and no face data is recorded, stored, sent to us or shared with anyone.
 *   It is not used to identify you, for advertising, or for any other purpose.
+*   The only thing kept with a session is a count of how many times your buddy reminded you. The percentage of time your eyes were on your work is shown during the session and is not saved.
+*   The camera stops when the session ends.
 
 The Application asks for camera permission first. You can turn eye tracking off in the Application's Settings, or turn off camera access for the Application in iOS Settings.
 
