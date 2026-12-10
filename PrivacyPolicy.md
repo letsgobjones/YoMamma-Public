@@ -1,111 +1,91 @@
 # Privacy Policy for Yo! Mamma
 
-**Last Updated:** December 10, 2026
+**Effective 10 December 2026**
 
-**Introduction**
+This is the same policy as the one published at [yomamma-website.vercel.app/privacy](https://yomamma-website.vercel.app/privacy).
 
-Thank you for using Yo! Mamma! This policy explains how Brandon Jones ("we," "us") handles your information when you use our mobile app (the "Application").
+## The short version
 
-**In short:** Yo! Mamma has no accounts, no ads, no analytics and no tracking. Your sessions, tasks, plans and settings stay on your device, and we do not receive them. The camera is used only to follow your eyes during focus sessions, and nothing it sees is recorded, saved or sent.
+*   Yo! Mamma has no accounts. You never sign up or log in.
+*   Everything you put in the app (plans, tasks, progress, gold, your room) is stored on your iPhone, not on our servers. We don't run any servers for the app.
+*   The front camera follows your eyes during focus sessions. Face data is processed in memory, on your phone, and is never recorded, saved or sent.
+*   No ads, no analytics, no tracking. We don't sell or share your data, because we never receive it.
 
-**Information Stored on Your Device**
+## Who we are
 
-The Application keeps the following on your device so the app can work:
+Yo! Mamma ("the app") is a study companion for iPhone and iPad, published on the App Store by Brandon Jones and built by the Yo! Mamma team ("we", "us"). This policy covers the app and its website. If you have any question about it, email yomamma.app@gmail.com.
 
-*   Your chosen study buddy, the name you give (optional) and the title you wear.
-*   Your focus sessions, tasks, study plans and check-ins.
-*   Your gold, the items you have bought, how your room is decorated, and your achievements and streaks.
-*   Your settings, such as the timer length, voice, tone, tracking switches and notification times.
+## What we collect
 
-A small summary (your streak, today's minutes, what's next and your buddy's room) is shared with the Application's own widgets on your device so they can show it.
+Nothing that reaches us. The app has no accounts, no sign-in, no analytics or advertising SDKs, and no servers of ours that it talks to. The app's features run on your device. The only information we ever receive is what you choose to send us, for example by emailing us or by sending TestFlight feedback (see below).
 
-This information is not sent to us or to anyone else. It is kept for as long as the Application remains installed, and deleting the Application deletes it. You can also remove your sessions and tasks at any time in Settings > Delete history.
+## Data stored on your iPhone
 
-**Information We Collect**
+To work, the app keeps the following on your device only:
 
-We do not collect any personal information through the Application, and we do not run a server that receives your data.
+*   your name or nickname, if you enter one, and the study buddy you chose;
+*   your study plans, tasks, check-ins and focus sessions (times, lengths and results);
+*   your streaks, achievements, titles, gold, and the rooms, pets and decor you own or have arranged;
+*   your settings, such as appearance, voice, and whether pick-up detection is on.
 
-If you contact us for support, we receive your email address and whatever you choose to tell us, so we can reply.
+This data is shared between the app and its Home Screen and Lock Screen widgets through a storage area on your device that only Yo! Mamma can read. It is included in your iPhone's own backups, which Apple handles under your backup settings. We cannot see it. Deleting the app deletes it.
 
-We do not collect location data, contacts or photos.
+## Camera and face data
 
-**Camera and Face Data**
+The app uses the front camera, including the TrueDepth camera and Apple's ARKit face tracking on iPhones with Face ID, only while a focus session is running. It uses this to:
 
-On iPhones with Face ID, the Application uses the front (TrueDepth) camera, with Apple's ARKit face tracking, during focus sessions to see where your eyes are looking. This lets your study buddy's eyes follow yours, lets the Application warn you when you look at your phone, and lets it show how much of the session your eyes were on your work.
+*   work out where your eyes are looking, so your buddy can follow your gaze;
+*   notice when you are looking at your phone instead of your work, and show a warning;
+*   show how much of the session your eyes were on your work.
 
-*   The face and eye information is processed on your device, in memory, only while it is being used.
-*   No photos or video are taken, and no face data is recorded, stored, sent to us or shared with anyone.
-*   It is not used to identify you, for advertising, or for any other purpose.
-*   The only thing kept with a session is a count of how many times your buddy reminded you. The percentage of time your eyes were on your work is shown during the session and is not saved.
-*   The camera stops when the session ends.
+Face and camera data is processed in real time, in memory, on your device. No images, video, face geometry or face measurements are recorded, saved, or sent off your device, and they are not shared with us or anyone else. The only thing kept with your session is a count of how many times your buddy reminded you. The percentage of time your eyes were on your work is shown during the session and is not saved. Face data is never used for advertising, to identify you, or for any purpose other than the focus features above. The camera stops when the session ends. You can refuse or withdraw camera access at any time in your iPhone's Settings; the rest of the app keeps working.
 
-The Application asks for camera permission first. You can turn eye tracking off in the Application's Settings, or turn off camera access for the Application in iOS Settings.
+## Motion sensors
 
-**Motion Sensors**
+If pick-up detection is on, the app reads your iPhone's motion sensors during a session to notice when the phone is lifted or tilted. The readings are used on the spot and are not stored or sent. You can turn this off in the app's Settings.
 
-During focus sessions, the Application reads your device's motion sensors to notice when the phone is picked up. This happens on your device and nothing is stored or sent. You can turn it off in Settings.
+## Microphone and speech recognition
 
-**Microphone and Speech Recognition**
+You can say what you want to work on instead of typing it. The microphone is used only while the microphone button is on, and audio is not saved. Your words are turned into text using Apple's speech recognition. When your iPhone supports it, this happens entirely on your device. On devices that don't, the audio is sent to Apple to be transcribed, and Apple handles it under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/); it is never sent to us. If you prefer, just type instead.
 
-When you tap the microphone button to say what you want to work on, the Application uses the microphone and Apple's speech recognition to turn your words into text. The microphone is used only while the button is on, and audio is not stored by the Application. When your device supports it, recognition happens on your device. Otherwise your audio is sent to Apple to be recognised, under [Apple's privacy policy](https://www.apple.com/legal/privacy/). We never receive it.
+## Apple Intelligence
 
-**Apple Intelligence**
+On devices with Apple Intelligence, the app uses Apple's on-device language model to write your buddy's short live comments during a session and to break tasks into smaller steps. This runs on your device; what you type is not sent to us.
 
-Live comments during sessions and the Break it down feature use Apple Intelligence on your device. Your task names and session details are processed on your device and are not sent to us.
+## Notifications and widgets
 
-**Notifications**
+Check-in reminders and break alerts are scheduled on your device as local notifications. We do not run a push notification server and do not receive any device identifier. You can turn notifications off in your iPhone's Settings. Widgets read the same on-device data as the app.
 
-Check-in notifications are optional. If you allow them, the Application schedules them on your device at the times you choose. They are created and delivered by your device, not by a server. You can change the times in Settings, or turn off notifications for the Application in iOS Settings.
+## TestFlight beta
 
-**Sharing**
+If you test the app through Apple's TestFlight, Apple may share with us the information TestFlight collects, such as crash reports, the device model and iOS version, and any feedback or screenshots you choose to send, along with the name and email address you used for TestFlight. We use this only to fix problems and improve the app. See [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) and TestFlight's terms for how Apple handles it. App Store users may also choose, in their iPhone's settings, to share crash and usage data with app developers through Apple; that data is anonymous and comes to us only through Apple.
 
-If you tap a Share button, the Application creates a picture (for example, of a badge, your streak or your week) on your device. It goes only where you choose to send it through the iOS share sheet.
+## The website
 
-**In-App Gold**
+The website does not use cookies, analytics, advertising or tracking scripts, and has no forms. Fonts are served from the site, not from third parties. If you pick Light or Dark appearance, that choice is saved in your own browser's storage and is never sent to us. Like any website, the hosting provider that serves the pages may briefly process technical information such as your IP address to deliver them and keep them secure.
 
-Gold is earned by focusing and spent in the in-app shop. It cannot be bought with real money, and the Application does not handle any payment information.
+If you email us, we receive your email address and whatever you write, and use it only to reply and to help you. We delete support emails when they are no longer needed.
 
-**Information From Apple**
+## Sharing, selling and tracking
 
-Apple may give us aggregated information about the Application, such as downloads and crash reports, from users who agreed to share it with developers in their device settings. It does not identify you.
+We do not sell, rent or share personal information, and we do not track you across other companies' apps or websites. The app contains no third-party advertising or analytics code.
 
-**How We Use Information**
+## Children
 
-*   To respond to support requests.
-*   To understand and fix problems you report.
+Yo! Mamma is rated 9+ on the App Store in most countries and regions (12+ in Korea and Vietnam, A10 in Brazil). The app does not collect personal information from anyone, including children. If you believe a child has sent us personal information, for example by email, contact us and we will delete it.
 
-We do not sell your information, and we do not use it for advertising.
+## Your choices
 
-**Third-Party Access**
+*   You can deny or withdraw camera, microphone, speech recognition and notification permissions in Settings at any time.
+*   You can switch off pick-up detection and other features in the app's Settings.
+*   Deleting the app permanently deletes all of its data from your device.
+*   To ask about, or have us delete, anything you have sent us by email or TestFlight, email yomamma.app@gmail.com.
 
-We do not share your information with third parties. We may disclose information if required by law or to protect rights and safety.
+## Changes to this policy
 
-**Opt-Out Rights**
+If the app starts handling data differently, for example by adding a new feature that stores data outside your device, we will update this policy before that version is released and change the effective date above.
 
-Uninstall the Application to remove everything it has stored on your device.
+## Contact
 
-**Data Retention**
-
-We keep support emails only as long as needed to help you. Contact us at yomamma.app@gmail.com to delete your support-related data.
-
-Data stored on your device is retained as long as the Application remains installed.
-
-**Children's Privacy**
-
-We do not knowingly collect data from children under 13. You must be the minimum age of consent, as defined by your nation's laws, to submit personal information through the Application.
-
-**Security**
-
-Your information stays on your device, so we encourage you to keep your device safe and protected by a passcode. We take reasonable steps to protect any data we handle, but no method is 100% secure.
-
-**Changes**
-
-We may update this policy, and we will change the date above when we do. If we ever add features that collect information, such as accounts, syncing, purchases, advertising or analytics, we will update this policy to describe them. Continued use means you accept the changes.
-
-**Your Consent**
-
-By using the Application, you consent to this policy.
-
-**Contact Us**
-
-Contact us at yomamma.app@gmail.com with any questions.
+Brandon Jones, for the Yo! Mamma team
+Email: yomamma.app@gmail.com
